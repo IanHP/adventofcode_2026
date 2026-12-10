@@ -3,9 +3,21 @@
 version = 4
 
 [[package]]
-name = "part1"
+name = "day1_part1"
 version = "0.1.0"
 
 [[package]]
-name = "part2"
+name = "day1_part2"
+version = "0.1.0"
+
+[[package]]
+name = "day2_part1"
+version = "0.1.0"
+
+[[package]]
+name = "day2_part2"
+version = "0.1.0"
+
+[[package]]
+name = "day3_part1"
 version = "0.1.0"
