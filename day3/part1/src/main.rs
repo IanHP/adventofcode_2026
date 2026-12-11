@@ -1,6 +1,8 @@
+
+
 fn main() {
     // read in file
-    let input: String = read_file(&"day3/input.txt".to_string());
+    let input: String = read_file(&"day3/test.txt".to_string());
     // create table (constant time tree searcher)
     let table = create_tree_table(&input);
     // create list of each tree position
@@ -19,8 +21,10 @@ fn main() {
         };
         for size in 1..=max_size {
             // if trees at each corner, add 1
-            if table[row_init+size][col_init+size] && table[row_init+size][*col_init] && table[*row_init][col_init+size] {
-                square_count = square_count + 1;
+            square_count = if table[row_init+size][col_init+size] && table[row_init+size][*col_init] && table[*row_init][col_init+size] {
+                square_count + 1
+            } else {
+                square_count
             }
         }
     
